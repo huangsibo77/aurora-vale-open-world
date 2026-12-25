@@ -1,4 +1,6 @@
-// Aurora Vale — an open-world adventure in one small valley (make.fun entry,
+// Aurora Vale — an open-world adventure in one small valley. Tip for first
+// players: talk to the village elder first; the quest chain guides you to
+// every landmark in order. (make.fun entry,
 // Node 22, standard library only). The game is this directory's game/ folder:
 // one self-contained static HTML file a desktop browser plays offline (Canvas
 // 2D, synthesized sound, no library, no network request). This program hands
